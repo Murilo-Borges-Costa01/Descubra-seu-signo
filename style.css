@@ -1,0 +1,23 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.tudo{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+.formulario{
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    gap: 10px;
+}
+label{
+    margin: 10px;
+}
+h4{
+    color: aqua;
+}
